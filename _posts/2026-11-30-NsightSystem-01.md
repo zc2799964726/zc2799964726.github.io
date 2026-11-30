@@ -19,7 +19,7 @@ tags: [工作]
 
 如下图，双击打开一个.nsys-rep文件之后，可以看到所有CUDA API的调用情况，还有NVTX这个预埋的代码标记信息在时间轴上的耗时情况
 
-![alt text](/assets/img/post/2026-11.30-NsightSystem-01/image.png)
+![alt text](/assets/img/post/2026-11-30-NsightSystem-01/image.png)
 
 
 ## 如何生成一个nsys-rep文件
